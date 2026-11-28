@@ -8,6 +8,14 @@ use Illuminate\Support\Facades\Route;
 
 // Public Pixelforge Webhook Endpoint (Excluded from CSRF in bootstrap/app.php)
 Route::post('/webhooks/pixelforge', PixelforgeWebhookController::class)->name('webhooks.pixelforge');
+Route::get('/webhooks/pixelforge', function () {
+    return response()->json([
+        'status' => 'active',
+        'service' => 'Pixelforge Webhook Receiver',
+        'method' => 'POST',
+        'message' => 'Endpoint is operational and listening for incoming Pixelforge webhook events.'
+    ]);
+});
 
 // Landing Route: Redirect to generations if logged in, otherwise show landing
 Route::get('/', function () {
