@@ -4,7 +4,7 @@
 > Candidate: **Rao Yasir Tahir (Yasir Rajput)**  
 > Email: `yasirrajput185@gmail.com` | GitHub: `yasirrajput185`  
 > Pixelforge Account: `yasirrajput185@gmail.com`  
-> **Live Deployed App URL:** [https://gore-kate-bluetooth-disabled.trycloudflare.com](https://gore-kate-bluetooth-disabled.trycloudflare.com)
+> **Live Deployed App URL:** [https://finless-shield-unfiled.ngrok-free.dev](https://finless-shield-unfiled.ngrok-free.dev)
 
 ---
 
