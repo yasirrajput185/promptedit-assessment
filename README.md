@@ -3,7 +3,8 @@
 > **Senior Product Engineer Assessment Submission**  
 > Candidate: **Rao Yasir Tahir (Yasir Rajput)**  
 > Email: `yasirrajput185@gmail.com` | GitHub: `yasirrajput185`  
-> Pixelforge Account: `yasirrajput185@gmail.com`
+> Pixelforge Account: `yasirrajput185@gmail.com`  
+> **Live Deployed App URL:** [https://gore-kate-bluetooth-disabled.trycloudflare.com](https://gore-kate-bluetooth-disabled.trycloudflare.com)
 
 ---
 
