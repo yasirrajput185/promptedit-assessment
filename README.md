@@ -4,7 +4,8 @@
 > Candidate: **Rao Yasir Tahir (Yasir Rajput)**  
 > Email: `yasirrajput185@gmail.com` | GitHub: `yasirrajput185`  
 > Pixelforge Account: `yasirrajput185@gmail.com`  
-> **Live Deployed App URL:** [https://finless-shield-unfiled.ngrok-free.dev](https://finless-shield-unfiled.ngrok-free.dev)
+> **Live Deployed App URL:** [https://finless-shield-unfiled.ngrok-free.dev](https://finless-shield-unfiled.ngrok-free.dev)  
+> *Note on Staging Tunnel:* The interactive demo runs on a local staging tunnel (`ngrok`). If you plan to test the live instance and find it sleeping due to timezone differences, please contact `yasirrajput185@gmail.com` to coordinate an active session or a live technical walkthrough!
 
 ---
 
